@@ -16,7 +16,7 @@ students = [
     },
     {
         "id": "4002",
-        "name": "Johney Depp",
+        "name": "Johnny Depp",
         "major": "Economics",
         "starting_year": 2021,
         "total_attendance": 12,
@@ -26,7 +26,7 @@ students = [
     },
     {
         "id": "4003",
-        "name": "Emma Whatson",
+        "name": "Emma Watson",
         "major": "Physics",
         "starting_year": 2020,
         "total_attendance": 7,
@@ -47,7 +47,7 @@ students = [
     {
         "id": "4005",
         "name": "Suhana Pendhari",
-        "major": "Compute Science",
+        "major": "Computer Science",
         "starting_year": 2023,
         "total_attendance": 12,
         "standing": "G",
